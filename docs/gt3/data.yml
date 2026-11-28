@@ -1,5 +1,5 @@
 ---
-:generated_date_beijing: '2026-11-28'
+:generated_date_beijing: '2026-11-29'
 :source_yml: stocks-dividend-gt3.yml
 :filter:
   :dividend_yield_gt:
@@ -20899,51 +20899,6 @@
     :cash_dividend: 0.0
     :dividend_yield: 0.0
 :upcoming_dividends_6m:
-- :code: '000951'
-  :name: 中国重汽
-  :ex_dividend_date: '2026-11-27'
-  :equity_record_date: '2026-11-26'
-  :notice_date: '2026-11-20'
-  :cash_dividend_per_share: 0.541
-  :dividend_yield_pct: 2.7518
-  :progress: 实施分配
-  :plan_description: 10派5.41元(含税,扣税后4.869元)
-- :code: '002001'
-  :name: 新和成
-  :ex_dividend_date: '2026-11-27'
-  :equity_record_date: '2026-11-26'
-  :notice_date: '2026-11-20'
-  :cash_dividend_per_share: 0.2
-  :dividend_yield_pct: 0.8052
-  :progress: 实施分配
-  :plan_description: 10派2.00元(含税,扣税后1.80元)
-- :code: '002532'
-  :name: 天山铝业
-  :ex_dividend_date: '2026-11-27'
-  :equity_record_date: '2026-11-26'
-  :notice_date: '2026-11-21'
-  :cash_dividend_per_share: 0.3
-  :dividend_yield_pct: 3.0303
-  :progress: 实施分配
-  :plan_description: 10派3.00元(含税,扣税后2.70元)
-- :code: '002601'
-  :name: 龙佰集团
-  :ex_dividend_date: '2026-11-27'
-  :equity_record_date: '2026-11-26'
-  :notice_date: '2026-11-20'
-  :cash_dividend_per_share: 0.3
-  :dividend_yield_pct: 2.0891
-  :progress: 实施分配
-  :plan_description: 10派3.00元(含税,扣税后2.70元)
-- :code: '600998'
-  :name: 九州通
-  :ex_dividend_date: '2026-11-27'
-  :equity_record_date: '2026-11-26'
-  :notice_date: '2026-11-21'
-  :cash_dividend_per_share: 0.1
-  :dividend_yield_pct: 1.9646
-  :progress: 实施分配
-  :plan_description: 10派1.00元(含税,扣税后0.90元)
 - :code: '000333'
   :name: 美的集团
   :ex_dividend_date: '2026-11-30'
