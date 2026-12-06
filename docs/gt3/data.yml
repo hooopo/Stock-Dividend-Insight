@@ -1,5 +1,5 @@
 ---
-:generated_date_beijing: '2026-12-06'
+:generated_date_beijing: '2026-12-07'
 :source_yml: stocks-dividend-gt3.yml
 :filter:
   :dividend_yield_gt:
@@ -20929,6 +20929,15 @@
   :dividend_yield_pct: 1.75
   :progress: 实施分配
   :plan_description: 10派1.40元(含税,扣税后1.26元)
+- :code: '601328'
+  :name: 交通银行
+  :ex_dividend_date: '2026-12-11'
+  :equity_record_date: '2026-12-10'
+  :notice_date: '2026-12-07'
+  :cash_dividend_per_share: 0.168
+  :dividend_yield_pct: 1.875
+  :progress: 实施分配
+  :plan_description: 10派1.68元(含税,扣税后1.512元)
 - :code: '601658'
   :name: 邮储银行
   :ex_dividend_date: '2026-12-11'
@@ -20938,3 +20947,12 @@
   :dividend_yield_pct: 2.2581
   :progress: 实施分配
   :plan_description: 10派1.33元(含税,扣税后1.197元)
+- :code: '601988'
+  :name: 中国银行
+  :ex_dividend_date: '2026-12-11'
+  :equity_record_date: '2026-12-10'
+  :notice_date: '2026-12-07'
+  :cash_dividend_per_share: 0.119
+  :dividend_yield_pct: 1.6301
+  :progress: 实施分配
+  :plan_description: 10派1.19元(含税,扣税后1.071元)
