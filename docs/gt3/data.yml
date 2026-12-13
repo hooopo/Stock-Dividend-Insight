@@ -1,5 +1,5 @@
 ---
-:generated_date_beijing: '2026-12-13'
+:generated_date_beijing: '2026-12-14'
 :source_yml: stocks-dividend-gt3.yml
 :filter:
   :dividend_yield_gt:
@@ -20926,7 +20926,7 @@
   :equity_record_date: '2026-12-16'
   :notice_date: '2026-12-10'
   :cash_dividend_per_share: 0.1
-  :dividend_yield_pct:
+  :dividend_yield_pct: 1.4993
   :progress: 实施分配
   :plan_description: 10派1.00元(含税,扣税后0.90元)
 - :code: '600132'
@@ -20944,6 +20944,6 @@
   :equity_record_date: '2026-12-17'
   :notice_date: '2026-12-12'
   :cash_dividend_per_share: 25.6
-  :dividend_yield_pct: 1.6602
+  :dividend_yield_pct:
   :progress: 实施分配
   :plan_description: 10派256.00元(含税,扣税后230.40元)
