@@ -1,5 +1,5 @@
 ---
-:generated_date_beijing: '2026-12-19'
+:generated_date_beijing: '2026-12-20'
 :source_yml: stocks-dividend-gt3.yml
 :filter:
   :dividend_yield_gt:
@@ -19205,138 +19205,6 @@
   - :year: 2026
     :cash_dividend: 0.0
     :dividend_yield: 0.0
-- :code: '600428'
-  :name: 中远海特
-  :categories:
-  - 航运
-  - 交通运输
-  :avg_dividend_yield_3y: 2.2593
-  :min_dividend_yield_3y: 1.973
-  :dividend_yield: 2.5855210819411294
-  :consecutive_dividend_years: 6
-  :dividend_cash_per_share_latest_year: 0.325
-  :current_price: 12.57
-  :turnover_rate: 2.07
-  :market_cap: 34491000000.0
-  :volume: 568378.0
-  :avg_price: 12.4509
-  :dividend_payout_ratio: 0.0
-  :pos_30d: 1.0
-  :pe_ttm: 11.24
-  :pe_percentile: 0.1035
-  :valuation_label: 高位区域
-  :peg: 0.0787
-  :peg_level: 1
-  :net_profit_yoy: 147.1206
-  :finance_report_date: '2026-09-30'
-  :pb: 1.9
-  :pb_percentile: 0.9945
-  :drop_30d: -15.0046
-  :asset_liability_ratio: 54.8629
-  :interest_debt_ratio: 37.6385
-  :fcf_yield: -0.6892
-  :fcf_ev: -0.5404
-  :fcff_back: -237725666.9174
-  :roe_jq: 14.85
-  :roe_5y_avg_ge_12: false
-  :roe_5y_min_ge_8: false
-  :total_shares: 2743914081.0
-  :is_core: true
-  :core_categories:
-  - 交通运输
-  :is_whitelist: false
-  :whitelist_big_category:
-  :whitelist_sub_category:
-  :whitelist_categories: []
-  :first_yield:
-  :add_yield:
-  :heavy_yield:
-  :buy_method: min3y
-  :buy_price_5: 4.960122
-  :buy_price_6: 4.133435
-  :buy_price_7: 3.542944285714286
-  :need_drop_to_5: 60.53999999999999
-  :drop_to_5: 60.53999999999999
-  :drop_to_6: 67.11666666666667
-  :drop_to_7: 71.81428571428572
-  :roe_5y_avg: 9.006
-  :roe_5y_min: 3.15
-  :annual_dividends:
-  - :year: 2002
-    :cash_dividend: 0.13
-    :dividend_yield: 1.5064
-  - :year: 2003
-    :cash_dividend: 0.1
-    :dividend_yield: 1.3333
-  - :year: 2004
-    :cash_dividend: 0.3
-    :dividend_yield: 2.2338
-  - :year: 2005
-    :cash_dividend: 0.55
-    :dividend_yield: 6.7915
-  - :year: 2006
-    :cash_dividend: 0.4
-    :dividend_yield: 1.7841
-  - :year: 2007
-    :cash_dividend: 0.7
-    :dividend_yield: 1.7722
-  - :year: 2008
-    :cash_dividend: 0.4
-    :dividend_yield: 2.8703
-  - :year: 2009
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2010
-    :cash_dividend: 0.04
-    :dividend_yield: 0.6579
-  - :year: 2011
-    :cash_dividend: 0.02
-    :dividend_yield: 0.5115
-  - :year: 2012
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2013
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2014
-    :cash_dividend: 0.02
-    :dividend_yield: 0.1974
-  - :year: 2015
-    :cash_dividend: 0.01
-    :dividend_yield: 0.1733
-  - :year: 2016
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2017
-    :cash_dividend: 0.02
-    :dividend_yield: 0.5102
-  - :year: 2018
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2019
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
-  - :year: 2020
-    :cash_dividend: 0.02
-    :dividend_yield: 0.3361
-  - :year: 2021
-    :cash_dividend: 0.05
-    :dividend_yield: 1.0288
-  - :year: 2022
-    :cash_dividend: 0.16
-    :dividend_yield: 2.3426
-  - :year: 2023
-    :cash_dividend: 0.248
-    :dividend_yield: 4.1611
-  - :year: 2024
-    :cash_dividend: 0.279
-    :dividend_yield: 4.0086
-  - :year: 2025
-    :cash_dividend: 0.325
-    :dividend_yield: 2.8915
-  - :year: 2026
-    :cash_dividend: 0.0
-    :dividend_yield: 0.0
 - :code: '002415'
   :name: 海康威视
   :categories:
@@ -20901,6 +20769,63 @@
   - :year: 2026
     :cash_dividend: 0.25
     :dividend_yield: 1.5509
+- :code: '600428'
+  :name: 中远海特
+  :categories:
+  - 航运
+  - 交通运输
+  :avg_dividend_yield_3y:
+  :min_dividend_yield_3y:
+  :dividend_yield: 0.0
+  :consecutive_dividend_years:
+  :dividend_cash_per_share_latest_year:
+  :current_price: 12.57
+  :turnover_rate: 2.07
+  :market_cap: 34491000000.0
+  :volume: 568378.0
+  :avg_price: 12.4509
+  :dividend_payout_ratio: 0.0
+  :pos_30d: 1.0
+  :pe_ttm: 11.24
+  :pe_percentile: 0.1035
+  :valuation_label: 偏高区域
+  :peg: 0.0787
+  :peg_level: 1
+  :net_profit_yoy: 147.1206
+  :finance_report_date: '2026-09-30'
+  :pb: 1.9
+  :pb_percentile: 0.9945
+  :drop_30d: -15.0046
+  :asset_liability_ratio: 54.8629
+  :interest_debt_ratio: 37.6385
+  :fcf_yield: -0.6892
+  :fcf_ev: -0.5404
+  :fcff_back: -237725666.9174
+  :roe_jq: 14.85
+  :roe_5y_avg_ge_12: false
+  :roe_5y_min_ge_8: false
+  :total_shares: 2743914081.0
+  :is_core: true
+  :core_categories:
+  - 交通运输
+  :is_whitelist: false
+  :whitelist_big_category:
+  :whitelist_sub_category:
+  :whitelist_categories: []
+  :first_yield:
+  :add_yield:
+  :heavy_yield:
+  :buy_method: min3y
+  :buy_price_5:
+  :buy_price_6:
+  :buy_price_7:
+  :need_drop_to_5:
+  :drop_to_5:
+  :drop_to_6:
+  :drop_to_7:
+  :roe_5y_avg: 9.006
+  :roe_5y_min: 3.15
+  :annual_dividends: []
 :upcoming_dividends_6m:
 - :code: '601800'
   :name: 中国交建
